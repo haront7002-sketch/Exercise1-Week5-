@@ -1,0 +1,44 @@
+@import url('https://fonts.googleapis.com/css2?family=BBH+Sans+Bartle&family=Special+Gothic+Expanded+One&display=swap');
+
+body {
+  background: #ff8fbe;
+  background: radial-gradient(circle, rgba(255, 143, 190, 1) 0%, rgba(148, 187, 233, 1) 100%);
+  font-family: BBH Sans Bartle Static;
+  text-align: center;
+  padding: 30px;
+}
+
+#spellArea {
+  margin: 20px auto;
+  padding: 15px;
+  min-height: 40px;
+  font-size: 1.3rem;
+  color: rgb(0, 0, 0);
+  font-weight: bold;
+}
+
+.buttons{
+    margin-top: 8px;
+}
+
+button{
+    appearance: none;
+    border: 0;
+    background: var(--accent);
+    color: white;
+    padding: 10px 14px;
+    border-radius: 10px;
+    font-weight: 600;
+    cursor: pointer;
+    margin: 0 8px;
+    transition:transform 120ms ease, box-shadow 120ms ease, opacity 120ms ease;
+}
+
+button.secondary{
+    background: transparent;
+    color: var(--accent);
+    border: 1px solid rgba(108,99,255,0.18);
+}
+
+button:active{transform:translateY(1px)}
+button:focus{outline: 3px solid rgba(108,99,255,0.14)}
